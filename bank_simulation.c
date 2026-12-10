@@ -83,6 +83,7 @@ int main() {
 
             case 5:
                 printf("\nThank you for using Python Bank!\n");
+                printf("\nstay safe and use online banking free of cost\n")
                 printf("Visit Again!\n");
                 return 0;
 
